@@ -101,7 +101,6 @@ export default function Home() {
             { name: "Congress Captain", person: "Maanya", img: "/congress_captain.jpg" },
             { name: "Speech Captain (Limited Prep)", person: "Mahadev", img: "/speech_captain.jpg" },
             { name: "Speech Captain (Prepared)", person: "Sree", img: "/speech_captain_2.jpg" },
-            { name: "Speech Captain (Interp)", person: "Kruthi?", img: "/speech_captain_2.jpg" },
           ].map((cap) => (
             <div key={`${cap.name}-${cap.person}`} className="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center transition hover:bg-white/[0.06]">
               <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15">
