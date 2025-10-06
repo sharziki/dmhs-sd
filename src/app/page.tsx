@@ -95,16 +95,18 @@ export default function Home() {
         <h2 className="text-center text-3xl font-bold">Captains & Leadership</h2>
         <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           {[
-            { name: "LD Captain", person: "Sharvil", img: "/ld_captain.jpg" },
-            { name: "LD Captain", person: "Joel", img: "/ld_captain_2.jpg" },
-            { name: "PF Captain", person: "Sivani", img: "/pf_captain.jpg" },
-            { name: "Congress Captain", person: "Maanya", img: "/congress_captain.jpg" },
-            { name: "Speech Captain (Limited Prep)", person: "Mahadev", img: "/speech_captain.jpg" },
-            { name: "Speech Captain (Prepared)", person: "Sree", img: "/speech_captain_2.jpg" },
+            { name: "LD Captain", person: "Sharvil" },
+            { name: "LD Captain", person: "Joel" },
+            { name: "PF Captain", person: "Sivani" },
+            { name: "Congress Captain", person: "Maanya" },
+            { name: "Speech Captain (Limited Prep)", person: "Mahadev" },
+            { name: "Speech Captain (Prepared)", person: "Sree" },
           ].map((cap) => (
             <div key={`${cap.name}-${cap.person}`} className="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center transition hover:bg-white/[0.06]">
-              <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15">
-                <Image src={cap.img} alt={cap.name} width={112} height={112} className="size-full object-cover" />
+              <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15 bg-white/10 flex items-center justify-center">
+                <svg className="size-16 text-white/60" fill="currentColor" viewBox="0 0 20 20">
+                  <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
+                </svg>
               </div>
               <h3 className="mt-4 text-lg font-semibold text-white">{cap.name}</h3>
               <p className="text-sm text-neutral-300">{cap.person}</p>
@@ -120,18 +122,9 @@ export default function Home() {
           <div className="mt-4 space-y-4">
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
               <p className="text-xs uppercase tracking-wide text-white/60">From Mrs. Ritchie</p>
-              <h3 className="mt-1 font-medium text-white">Forms due this Friday</h3>
+              <h3 className="mt-1 font-medium text-white">Wilson Wyatt Sign up</h3>
               <div className="mt-2 space-y-2 text-sm text-neutral-300">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
-                <p>Integer porta, nisl id interdum efficitur, turpis nulla dictum magna, at interdum purus nibh sed orci. Sed vitae felis ipsum. Aenean id augue et ipsum bibendum laoreet.</p>
-              </div>
-            </div>
-            <div className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
-              <p className="text-xs uppercase tracking-wide text-white/60">From Mrs. Ritchie</p>
-              <h3 className="mt-1 font-medium text-white">Emory permission slips</h3>
-              <div className="mt-2 space-y-2 text-sm text-neutral-300">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras feugiat, orci non pharetra convallis, purus lectus rutrum justo, vitae ullamcorper ligula nisl id dui.</p>
-                <p>Vivamus venenatis, arcu non efficitur rhoncus, risus sapien porttitor lorem, nec porta eros lorem non justo. Curabitur faucibus, metus at luctus dictum, nibh arcu ullamcorper nisi, non aliquam mi eros at velit.</p>
+                <p>Talk to your captains if you would like to compete in Wilson Wyatt this Saturday (10/11) ASAP.</p>
               </div>
             </div>
           </div>
@@ -157,12 +150,12 @@ export default function Home() {
       </section>
 
       {/* Upcoming Deadlines */}
-      <section className="mt-20">
+      {/* <section className="mt-20">
         <h2 className="text-center text-3xl font-bold">Upcoming Deadlines</h2>
         <div className="mx-auto mt-8 grid max-w-5xl gap-4 md:grid-cols-2">
           {[ 
             { date: "Sep 18, 2025", title: "Team Fee Due", desc: "$50 team fee due to Treasurer or online portal." },
-            { date: "Aug 25, 2025", title: "Interest Meeting RSVP", desc: "Fill out the RSVP form if you’re attending." },
+            { date: "Aug 25, 2025", title: "Interest Meeting RSVP", desc: "Fill out the RSVP form if you're attending." },
             { date: "Oct 1, 2025", title: "Uniform Orders", desc: "Jackets/shirts orders close at midnight." },
             { date: "Jan 15, 2026", title: "Emory Permission Slip", desc: "Turn in signed slip and travel form to Mrs. Ritchie." },
           ].map((d) => (
@@ -178,7 +171,7 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* Recent Announcements moved above */}
     </div>

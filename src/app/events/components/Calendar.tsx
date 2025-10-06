@@ -52,6 +52,7 @@ export default function Calendar() {
 
   const staticEvents: CalendarEvent[] = [
     { date: "2025-09-18", title: "Team Fee Due ($50)", desc: "Submit payment to Treasurer or portal by end of day." },
+    { date: "2025-10-11", title: "Wilson Wyatt @ Highlands Latin", desc: "Tournament competition - talk to your captains if you would like to compete." },
     { date: "2026-01-15", title: "Emory Permission Slip Due", desc: "Turn in signed slip and travel form to Mrs. Ritchie." },
   ]
 

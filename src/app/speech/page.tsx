@@ -46,14 +46,22 @@ export default function SpeechPage() {
             <h2 className="text-2xl font-bold">Meet the Captains</h2>
             <div className="mt-5 grid gap-6">
               <div>
-                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15"><Image src="/speech_captain.jpg" alt="Speech Captain" width={112} height={112} className="size-full object-cover" /></div>
-                <h3 className="mt-3 font-semibold text-white">Sarah Brown</h3>
-                <p className="text-sm text-neutral-300">Two-time OO state champion.</p>
+                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15 bg-white/10 flex items-center justify-center">
+                  <svg className="size-16 text-white/60" fill="currentColor" viewBox="0 0 20 20">
+                    <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
+                  </svg>
+                </div>
+                <h3 className="mt-3 font-semibold text-white">Mahadev</h3>
+                <p className="text-sm text-neutral-300">Speech Captain (Limited Prep)</p>
               </div>
               <div>
-                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15"><Image src="/speech_captain_2.jpg" alt="Speech Captain" width={112} height={112} className="size-full object-cover" /></div>
-                <h3 className="mt-3 font-semibold text-white">Kevin Johnson</h3>
-                <p className="text-sm text-neutral-300">Nationally ranked HI performer.</p>
+                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15 bg-white/10 flex items-center justify-center">
+                  <svg className="size-16 text-white/60" fill="currentColor" viewBox="0 0 20 20">
+                    <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
+                  </svg>
+                </div>
+                <h3 className="mt-3 font-semibold text-white">Sree</h3>
+                <p className="text-sm text-neutral-300">Speech Captain (Prepared)</p>
               </div>
             </div>
           </div>

@@ -54,14 +54,13 @@ export default function CongressPage() {
             <h2 className="text-2xl font-bold">Meet the Captains</h2>
             <div className="mt-5 grid gap-6">
               <div>
-                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15"><Image src="/congress_captain.jpg" alt="Congress Captain" width={112} height={112} className="size-full object-cover" /></div>
-                <h3 className="mt-3 font-semibold text-white">David Green</h3>
-                <p className="text-sm text-neutral-300">Parliamentary expert and senior leader.</p>
-              </div>
-              <div>
-                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15"><Image src="/congress_captain_2.jpg" alt="Congress Captain" width={112} height={112} className="size-full object-cover" /></div>
-                <h3 className="mt-3 font-semibold text-white">Jessica Black</h3>
-                <p className="text-sm text-neutral-300">Legislation writer; state finalist.</p>
+                <div className="mx-auto size-28 overflow-hidden rounded-full border border-white/15 bg-white/10 flex items-center justify-center">
+                  <svg className="size-16 text-white/60" fill="currentColor" viewBox="0 0 20 20">
+                    <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
+                  </svg>
+                </div>
+                <h3 className="mt-3 font-semibold text-white">Maanya</h3>
+                <p className="text-sm text-neutral-300">Congress Captain</p>
               </div>
             </div>
           </div>
